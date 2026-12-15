@@ -13,7 +13,7 @@ typedef signed long long ll;
 //-------------------------------------------------------
 
 double dp[10000];
-
+double ret[101010];
 double test(double d,ll a) {
 	int i,j;
 	
@@ -31,13 +31,18 @@ double test(double d,ll a) {
 void solve2(ll a) {
 	int i,j,k,l,r,x,y; string s;
 	
-	double L=0,R=1e10;
-	FOR(i,100) {
-		double M=(L+R)/2.0;
-		if(test(M,a)>=M) L=M;
-		else R=M;
+	if(ret[a]==0) {
+	
+		double L=0,R=1e10;
+		FOR(i,100) {
+			double M=(L+R)/2.0;
+			if(test(M,a)>=M) L=M;
+			else R=M;
+		}
+		ret[a]=(L+R)/2.0;
+
 	}
-	_P("%.12lf\n",(L+R)/2.0);
+	_P("%.12lf\n",ret[a]);
 }
 
 int T;
