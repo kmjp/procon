@@ -13,7 +13,7 @@ lxml==6.1.0
 mccabe==0.6.1
 online-judge-tools==7.3.0
 pathspec==0.6.0
-pylint==2.4.4
+pylint==4.0.9
 regex==2019.11.1
 requests==2.33.0
 requests-cache==0.5.2
